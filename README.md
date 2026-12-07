@@ -38,7 +38,7 @@
 
 <div data-importer="stats" align="center">
   <img src="https://streak-stats.demolab.com?user=LeaderAssemble&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/activity.svg" height="170" alt="GitHub contribution activity and streaks" />
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
 </div>
 
 ###
@@ -71,7 +71,7 @@
 
 <div data-importer="stats" align="center">
   <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/languages.svg" height="150" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/languages-output/languages.svg" height="150" alt="languages graph"  />
 </div>
 
 ###
@@ -85,7 +85,11 @@
 
 ###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/snake-output/snake.svg" alt="Snake animation" />
+<picture data-importer="snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/snake-output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/snake-output/snake.svg">
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/snake-output/snake.svg" alt="Snake animation" />
+</picture>
 
 ###
 
