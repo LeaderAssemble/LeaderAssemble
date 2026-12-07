@@ -73,8 +73,11 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/languages-output/languages.svg" height="150" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/stats.svg" width="600" alt="GitHub stats" />
+</div>
+
+<div data-importer="languages" align="center">
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/languages-output/languages.svg" width="400" alt="Most used languages" />
 </div>
 
 ###
