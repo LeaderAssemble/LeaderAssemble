@@ -19,12 +19,60 @@ jobs:
 
     steps:
       - name: generate stats.svg
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&disable_animations=false&theme=dracula&locale=en&hide_border=false
-          path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from html import escape
+          from pathlib import Path
+          from urllib.parse import quote
+          from urllib.request import Request, urlopen
+
+          username = os.environ["GITHUB_USERNAME"]
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "profile-readme-generator",
+          }
+
+          def get_json(url):
+              request = Request(url, headers=headers)
+              with urlopen(request) as response:
+                  return json.load(response)
+
+          encoded_username = quote(username, safe="")
+          user = get_json(f"https://api.github.com/users/{encoded_username}")
+          repos = []
+          page = 1
+          while True:
+              page_repos = get_json(
+                  f"https://api.github.com/users/{encoded_username}/repos"
+                  f"?type=owner&per_page=100&page={page}&sort=updated"
+              )
+              repos.extend(page_repos)
+              if len(page_repos) < 100:
+                  break
+              page += 1
+
+          owned_repos = [repo for repo in repos if not repo["fork"]]
+          stars = sum(repo["stargazers_count"] or 0 for repo in owned_repos)
+          forks = sum(repo["forks_count"] or 0 for repo in owned_repos)
+
+          out = Path("dist")
+          out.mkdir(parents=True, exist_ok=True)
+          stats = f"""<svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170">
+            <rect width="360" height="170" rx="12" fill="#1b1f2a" stroke="#6272a4"/>
+            <text x="24" y="34" fill="#ff79c6" font-family="Arial" font-size="18" font-weight="700">{escape(username)}'s GitHub Stats</text>
+            <g fill="#f8f8f2" font-family="Arial" font-size="14">
+              <text x="24" y="68">Total Stars Earned:</text><text x="336" y="68" text-anchor="end" font-weight="700">{stars}</text>
+              <text x="24" y="92">Public Repositories:</text><text x="336" y="92" text-anchor="end" font-weight="700">{user["public_repos"]}</text>
+              <text x="24" y="116">Total Forks:</text><text x="336" y="116" text-anchor="end" font-weight="700">{forks}</text>
+              <text x="24" y="140">Followers:</text><text x="336" y="140" text-anchor="end" font-weight="700">{user["followers"]}</text>
+            </g>
+          </svg>"""
+          (out / "stats.svg").write_text(stats, encoding="utf-8")
+          PY
 
 
       - name: push stats.svg to the output branch
