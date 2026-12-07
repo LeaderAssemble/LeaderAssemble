@@ -84,7 +84,7 @@
 
 <div data-importer="socials" align="left">
   <a href="https://www.linkedin.com/in/aniket-singh-yadav-22821135a/"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" /></a>
-  <a href="mailto:yadavaniketsingh22@gmail.com"><img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=EA4335&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="email" /></a>
+  <a href="mailto:yadavaniketsingh22@gmail.com"><img src="./assets/email.svg" width="40" height="40" alt="Email" /></a>
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
 </div>
