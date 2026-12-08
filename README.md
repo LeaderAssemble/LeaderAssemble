@@ -54,18 +54,6 @@
 
 ###
 
-<h3 align="center">💣 Bomberman</h3>
-
-<div data-importer="bomberman" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-    <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-  </picture>
-</div>
-
-###
-
 <p data-importer="text" align="left">Hello World!!</p>
 
 ###
@@ -80,6 +68,18 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
+</div>
+
+###
+
+<h3 align="center">💣 Bomberman</h3>
+
+<div data-importer="bomberman" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+    <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+  </picture>
 </div>
 
 ###
