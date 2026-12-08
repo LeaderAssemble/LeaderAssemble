@@ -54,6 +54,18 @@
 
 ###
 
+<h3 align="center">🚀 Galaga</h3>
+
+<div data-importer="galaga" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
+    <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
+  </picture>
+</div>
+
+###
+
 <p data-importer="text" align="left">Hello World!!</p>
 
 ###
@@ -78,6 +90,18 @@
 
 <div data-importer="languages" align="center">
   <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/languages-output/languages.svg" width="400" alt="Most used languages" />
+</div>
+
+###
+
+<h3 align="center">🧱 Breakout</h3>
+
+<div data-importer="breakout" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/breakout-contribution-graph.svg">
+    <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/breakout-contribution-graph.svg">
+  </picture>
 </div>
 
 ###
@@ -111,6 +135,18 @@
 
 ###
 
+<h3 align="center">🫧 Puzzle Bobble</h3>
+
+<div data-importer="puzzle-bobble" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/puzzle-bobble-contribution-graph-dark.svg?game=puzzle-bobble">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
+    <img alt="Puzzle Bobble contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
+  </picture>
+</div>
+
+###
+
 <div data-importer="image" align="center">
   <img data-importer="image" height="200" src="https://i.imgflip.com/65efzo.gif"  />
 </div>
@@ -129,29 +165,7 @@
 
 ###
 
-<div data-importer="galaga" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
-    <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
-  </picture>
-</div>
-
-<div data-importer="breakout" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/breakout-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/breakout-contribution-graph.svg">
-    <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/breakout-contribution-graph.svg">
-  </picture>
-</div>
-
-<div data-importer="puzzle-bobble" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/puzzle-bobble-contribution-graph-dark.svg?game=puzzle-bobble">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
-    <img alt="Puzzle Bobble contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
-  </picture>
-</div>
+<h3 align="center">💣 Bomberman</h3>
 
 <div data-importer="bomberman" align="center">
   <picture>
