@@ -85,7 +85,7 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/stats.svg" width="420" alt="GitHub stats" align="middle" />
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/stats.svg" width="467" alt="GitHub stats" align="middle" />
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/languages-output/languages.svg" width="320" alt="Most used languages" align="middle" />
 </div>
