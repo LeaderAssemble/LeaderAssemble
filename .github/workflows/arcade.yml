@@ -18,11 +18,11 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - name: generate Pac-Man, Galaga, Breakout, and Puzzle Bobble contribution graphs
+      - name: generate Pac-Man, Galaga, Breakout, Puzzle Bobble, and Bomberman graphs
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: 'pacman,galaga,breakout,puzzle-bobble'
+          games: 'pacman,galaga,breakout,puzzle-bobble,bomberman'
 
 
       - name: push arcade game graphs to the output branch
