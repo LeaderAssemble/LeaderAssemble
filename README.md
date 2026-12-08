@@ -54,13 +54,13 @@
 
 ###
 
-<h3 align="center">🚀 Galaga</h3>
+<h3 align="center">💣 Bomberman</h3>
 
-<div data-importer="galaga" align="center">
+<div data-importer="bomberman" align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
-    <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+    <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
   </picture>
 </div>
 
@@ -165,12 +165,12 @@
 
 ###
 
-<h3 align="center">💣 Bomberman</h3>
+<h3 align="center">🚀 Galaga</h3>
 
-<div data-importer="bomberman" align="center">
+<div data-importer="galaga" align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-    <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
+    <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/pacman-output/galaga-contribution-graph.svg">
   </picture>
 </div>
