@@ -13,7 +13,7 @@
 ## Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,php,docker" height="48" alt="JavaScript, TypeScript, HTML, CSS, Python, PHP, and Docker" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,cs,dotnet,mysql,js,ts,html,css,py,php,docker" height="48" alt="C, C++, Java, C#, .NET, MySQL, JavaScript, TypeScript, HTML, CSS, Python, PHP, and Docker" />
 </p>
 
 ## From my Spotify
