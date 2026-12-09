@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate stats.svg
+      - name: generate stats and activity cards
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -156,10 +156,89 @@ jobs:
             <text x="382" y="118" fill="#f8f8f2" font-family="Arial" font-size="24" font-weight="700" text-anchor="middle">{grade}</text>
           </svg>"""
           (out / "stats.svg").write_text(stats, encoding="utf-8")
+
+          contribution_data = get_json(
+              f"https://github-contributions-api.jogruber.de/v4/{encoded_username}?y=last"
+          )
+          recent_contributions = contribution_data["contributions"][-30:]
+          if len(recent_contributions) < 2:
+              raise ValueError("Not enough contribution data to build the activity graph")
+
+          dates = [
+              datetime.strptime(item["date"], "%Y-%m-%d").date()
+              for item in recent_contributions
+          ]
+          counts = [int(item["count"]) for item in recent_contributions]
+          chart_width = 800
+          chart_height = 245
+          plot_left = 52
+          plot_right = 780
+          plot_top = 48
+          plot_bottom = 195
+          plot_height = plot_bottom - plot_top
+          plot_width = plot_right - plot_left
+          tick_step = max(1, math.ceil(max(counts, default=0) / 4))
+          axis_max = tick_step * 4
+          points = [
+              (
+                  plot_left + plot_width * index / (len(counts) - 1),
+                  plot_bottom - plot_height * count / axis_max,
+              )
+              for index, count in enumerate(counts)
+          ]
+          line_path = "M " + " L ".join(
+              f"{x:.1f} {y:.1f}" for x, y in points
+          )
+          area_path = (
+              f"{line_path} L {points[-1][0]:.1f} {plot_bottom} "
+              f"L {points[0][0]:.1f} {plot_bottom} Z"
+          )
+          grid = []
+          for tick in range(5):
+              value = axis_max - tick * tick_step
+              y = plot_top + plot_height * tick / 4
+              grid.append(
+                  f'<path d="M {plot_left} {y:.1f} H {plot_right}" '
+                  'stroke="#334155" stroke-dasharray="2 4"/>'
+              )
+              grid.append(
+                  f'<text x="{plot_left - 10}" y="{y + 4:.1f}" fill="#38bdae" '
+                  'font-family="Arial" font-size="10" text-anchor="end">'
+                  f"{value}</text>"
+              )
+          date_labels = []
+          for index in sorted(set([0, 5, 10, 15, 20, 25, len(dates) - 1])):
+              x = points[index][0]
+              date_labels.append(
+                  f'<text x="{x:.1f}" y="{plot_bottom + 20}" fill="#38bdae" '
+                  'font-family="Arial" font-size="10" text-anchor="middle">'
+                  f"{dates[index].strftime('%b %d')}</text>"
+              )
+          dots = "".join(
+              f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.5" fill="#38bdae"/>'
+              for x, y in points
+          )
+          activity = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{chart_width}" height="{chart_height}" viewBox="0 0 {chart_width} {chart_height}" role="img" aria-labelledby="activity-title">
+            <title id="activity-title">{escape(username)}'s Daily GitHub Contributions</title>
+            <defs>
+              <linearGradient id="activity-area" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.55"/>
+                <stop offset="100%" stop-color="#bf91f3" stop-opacity="0.02"/>
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" rx="8" fill="#1a1b27"/>
+            <text x="{plot_left}" y="27" fill="#70a5fd" font-family="Arial" font-size="16" font-weight="700">Daily Contributions</text>
+            {''.join(grid)}
+            <path d="{area_path}" fill="url(#activity-area)"/>
+            <path d="{line_path}" fill="none" stroke="#bf91f3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            {dots}
+            {''.join(date_labels)}
+          </svg>"""
+          (out / "activity.svg").write_text(activity, encoding="utf-8")
           PY
 
 
-      - name: push stats.svg to the output branch
+      - name: push generated cards to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: stats-output

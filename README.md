@@ -97,7 +97,7 @@
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/38bdae/LeaderAssemble" width="663" alt="GitHub contribution activity calendar" />
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/activity.svg" width="800" alt="Daily GitHub contributions over the last 30 days" />
 </p>
 
 <details>
