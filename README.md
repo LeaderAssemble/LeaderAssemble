@@ -78,12 +78,18 @@
 
 <p align="center"><a href="https://open.spotify.com/playlist/4bpf9Sm9hg7c9LLrSPTJDK"><strong>My playlist #1</strong></a><br /><a href="https://open.spotify.com/track/34irl1fwZjGeArDmY9anKm"><strong>Lose My Mind (feat. Doja Cat)</strong> - Don Toliver, Doja Cat</a><br /><a href="https://open.spotify.com/playlist/4bpf9Sm9hg7c9LLrSPTJDK">Open playlist on Spotify</a></p>
 
-## GitHub
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LeaderAssemble&theme=tokyonight" width="700" alt="GitHub contributions and profile summary" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/languages-output/languages.svg" width="320" alt="Most used languages" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/stats.svg" width="467" alt="GitHub stats" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/languages-output/languages.svg" width="320" alt="Most used languages" />
 </p>
 
 <details>
