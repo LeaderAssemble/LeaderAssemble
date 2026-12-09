@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Aniket%20Singh%20Yadav&fontSize=42&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&desc=LEARNER%20%26%20DEVELOPER&descSize=17&descAlign=50&descAlignY=60&theme=cobalt" width="100%" alt="Aniket Singh Yadav - Learner and Developer" />
-</p>
+<h1 align="center">Hey, I'm Aniket ðŸ‘‹</h1>
 
-<p align="center">Currently a learner and developer who loves making things.</p>
+<p align="center">A learner and developer who loves making things.</p>
 
 <p align="center">
   <a href="https://github.com/LeaderAssemble?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
