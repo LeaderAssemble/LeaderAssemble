@@ -1,6 +1,6 @@
-<h1 align="center">Hey, I'm Aniket</h1>
-
-<p align="center">I'm a learner and developer building practical web apps and AI-powered projects.</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:243B70&height=290&section=header&text=Aniket%20Singh%20Yadav&fontSize=56&fontColor=78A9FF&fontAlign=50&fontAlignY=40&desc=Learner%20%26%20Developer%20%7C%20Building%20Web%20%26%20AI%20Projects&descSize=19&descAlign=50&descAlignY=62&animation=fadeIn" alt="Wave banner with Aniket Singh Yadav" />
+</p>
 
 <p align="center">
   <a href="https://github.com/LeaderAssemble?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
