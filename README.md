@@ -13,9 +13,13 @@
 ## Toolkit
 
 <p align="center">
- <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,py,php,html,css,mysql,dotnet" height="48" alt="" />
- <br />
- <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nestjs,graphql,storybook,docker,aws,linux,git,jest" height="48" alt="" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,py,php,html,css" height="48" alt="" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=dotnet,react,nextjs,tailwind,nestjs,graphql,storybook,flutter,docker,aws,linux,git,jest" height="48" alt="" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,tensorflow,pytorch" height="48" alt="" />
+  <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" height="48" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/thealgorithms/thealgorithms-original.svg" height="48" alt="" />
 </p>
 
 ## From my Spotify
