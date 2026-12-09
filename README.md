@@ -16,6 +16,7 @@
   <a href="https://m.youtube.com/@ghostridersofficiaL"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://www.instagram.com/theaniketverse_001?dmpr=MXRvZWFwbmpiY2R3dA=="><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://t.me/leaderassemble"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=LeaderAssemble&style=for-the-badge&label=PROFILE%20VIEWS" alt="Profile views" />
 </p>
 
 ## Featured Projects
@@ -147,6 +148,4 @@
 
 <p align="center">
   <a href="https://github.com/LeaderAssemble?tab=overview">View my GitHub activity</a>
-  &nbsp;·&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=LeaderAssemble&style=flat" alt="Profile visitors" />
 </p>
