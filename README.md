@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Aniket ðŸ‘‹</h1>
+<h1 align="center">Hey, I'm Aniket</h1>
 
 <p align="center">A learner and developer who loves making things.</p>
 
@@ -98,6 +98,6 @@
 
 <p align="center">
   <a href="https://github.com/LeaderAssemble?tab=overview">View my GitHub activity</a>
-  &nbsp;Â·&nbsp;
+  &nbsp;·&nbsp;
   <img src="https://komarev.com/ghpvc/?username=LeaderAssemble&style=flat" alt="Profile visitors" />
 </p>
