@@ -128,10 +128,14 @@
 ###
 
 <div data-importer="music" align="center">
-  <a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b">
-    <img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028863bc11d2aa12b54f5aeb36" width="180" alt="Blinding Lights by The Weeknd - open on Spotify" />
+  <a href="https://open.spotify.com/user/31pb77s35mwq5y3midv4znhpjmtu">
+    <img src="https://i.scdn.co/image/ab6775700000ee851f803a6751a5b6d85b4b1996" width="64" alt="Aniket's Spotify profile picture" />
   </a>
-  <p><strong>Blinding Lights</strong> - The Weeknd · <a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b">Listen on Spotify</a></p>
+  <br />
+  <a href="https://open.spotify.com/track/34irl1fwZjGeArDmY9anKm">
+    <img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0207d682499a11b71c84f86b55" width="180" alt="Lose My Mind by Don Toliver and Doja Cat - open on Spotify" />
+  </a>
+  <p><a href="https://open.spotify.com/playlist/4bpf9Sm9hg7c9LLrSPTJDK"><strong>My playlist #1</strong></a><br /><a href="https://open.spotify.com/track/34irl1fwZjGeArDmY9anKm"><strong>Lose My Mind (feat. Doja Cat)</strong> - Don Toliver, Doja Cat</a><br /><a href="https://open.spotify.com/playlist/4bpf9Sm9hg7c9LLrSPTJDK">Open playlist on Spotify</a></p>
 </div>
 
 ###
