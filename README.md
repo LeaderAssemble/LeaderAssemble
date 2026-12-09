@@ -13,9 +13,7 @@
 ## Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nestjs,graphql,storybook" height="48" alt="JavaScript, TypeScript, React, Next.js, Tailwind, NestJS, GraphQL, and Storybook" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=py,go,rust,aws,linux,git,jest" height="48" alt="Python, Go, Rust, AWS, Linux, Git, and Jest" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,php,docker" height="48" alt="JavaScript, TypeScript, HTML, CSS, Python, PHP, and Docker" />
 </p>
 
 ## From my Spotify
