@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2500&amp;pause=900&amp;color=00E5FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Intelligent+Solutions;AI+%26+Full-Stack+Developer;Turning+Ideas+Into+Reality;Exploring+the+Future+of+AI;Code.+Create.+Innovate.;Engineering+What's+Next." alt="Typing taglines: Building Intelligent Solutions, AI and Full-Stack Developer, Turning Ideas Into Reality, Exploring the Future of AI, Code Create Innovate, Engineering What's Next" />
+</p>
+
+<p align="center">
   <a href="https://github.com/LeaderAssemble?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
   <a href="https://www.linkedin.com/in/aniket-singh-yadav-22821135a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:yadavaniketsingh22@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
