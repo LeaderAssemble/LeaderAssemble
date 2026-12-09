@@ -12,14 +12,11 @@
 
 ## Toolkit
 
-| Category | Skills and technologies |
-|:--|:--|
-| **Languages** | C · C++ · C# · Java · JavaScript · PHP · Python · TypeScript |
-| **Frontend** | HTML · CSS · React · Next.js · Tailwind CSS |
-| **Backend & APIs** | .NET · NestJS · GraphQL |
-| **Database** | MySQL |
-| **Tools & Cloud** | Docker · AWS · Linux · Git |
-| **Testing & UI** | Jest · Storybook |
+<p align="center">
+ <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,py,php,html,css,mysql,dotnet" height="48" alt="" />
+ <br />
+ <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nestjs,graphql,storybook,docker,aws,linux,git,jest" height="48" alt="" />
+</p>
 
 ## From my Spotify
 
