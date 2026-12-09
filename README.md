@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:243B70&height=290&section=header&text=Aniket%20Singh%20Yadav&fontSize=56&fontColor=78A9FF&fontAlign=50&fontAlignY=40&desc=Learner%20%26%20Developer%20%7C%20Building%20Web%20%26%20AI%20Projects&descSize=19&descAlign=50&descAlignY=62&animation=fadeIn&v=471fe6b" alt="Wave banner with Aniket Singh Yadav" />
+  <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/main/assets/profile-header.svg" alt="Aniket Singh Yadav - Learner and Developer" />
 </p>
 
 <p align="center">
