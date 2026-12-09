@@ -128,7 +128,10 @@
 ###
 
 <div data-importer="music" align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=LeaderAssemble&count=5" alt="Spotify recently played"  />
+  <a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b">
+    <img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028863bc11d2aa12b54f5aeb36" width="180" alt="Blinding Lights by The Weeknd - open on Spotify" />
+  </a>
+  <p><strong>Blinding Lights</strong> - The Weeknd · <a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b">Listen on Spotify</a></p>
 </div>
 
 ###
