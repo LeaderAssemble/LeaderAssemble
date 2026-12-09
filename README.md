@@ -92,10 +92,17 @@
   <img src="https://raw.githubusercontent.com/LeaderAssemble/LeaderAssemble/stats-output/stats.svg" width="467" alt="GitHub stats" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=LeaderAssemble&theme=tokyonight&hide_border=true" width="495" alt="GitHub contribution streak, total contributions, and longest streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/38bdae/LeaderAssemble" width="663" alt="GitHub contribution activity calendar" />
+</p>
+
 <details>
-  <summary>Streaks and achievements</summary>
+  <summary>Achievements</summary>
   <br />
-  <p align="center"><img src="https://streak-stats.demolab.com?user=LeaderAssemble&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" width="620" alt="GitHub contribution streak summary" /></p>
   <p align="center"><img src="https://trophy.ryglcloud.net/?username=LeaderAssemble&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false" width="100%" alt="GitHub achievement trophies" /></p>
 </details>
 
